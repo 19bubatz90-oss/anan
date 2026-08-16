@@ -1,0 +1,6 @@
+{
+  "name": "GhostMax v40 Vision & Hardware",
+  "description": "GhostMax v40.0 Vision & Hardware - AI Autonomous Agent Orchestration Platform with 10-Agent Swarm Matrix, Real-Time Hardware Telemetry, 30-Provider Hub, and AST Safety Guard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
